@@ -1,0 +1,20 @@
+mois,employe_id,nom,departement,salaire_brut,taux_charges,budget_prevu
+2025-01,E001,Martin Sophie,RH,3200,0.45,3500
+2025-01,E002,Durand Pierre,Finance,4100,0.45,4000
+2025-01,E003,Leroy Claire,Commercial,3600,0.45,3800
+2025-01,E004,Bernard Lucas,IT,4500,0.45,4500
+2025-01,E005,Petit Emma,RH,2900,0.45,3100
+2025-01,E006,Moreau Thomas,Finance,3800,0.45,3900
+2025-02,E001,Martin Sophie,RH,3200,0.45,3500
+2025-02,E002,Durand Pierre,Finance,4200,0.45,4000
+2025-02,E003,Leroy Claire,Commercial,3700,0.45,3800
+2025-02,E004,Bernard Lucas,IT,4500,0.45,4500
+2025-02,E005,Petit Emma,RH,2950,0.45,3100
+2025-02,E006,Moreau Thomas,Finance,3900,0.45,3900
+2025-03,E001,Martin Sophie,RH,3300,0.45,3500
+2025-03,E002,Durand Pierre,Finance,4200,0.45,4100
+2025-03,E003,Leroy Claire,Commercial,3700,0.45,3800
+2025-03,E004,Bernard Lucas,IT,4600,0.45,4500
+2025-03,E005,Petit Emma,RH,3000,0.45,3100
+2025-03,E006,Moreau Thomas,Finance,3950,0.45,3900
+2025-03,E007,Girard Julie,Commercial,3400,0.45,3400
